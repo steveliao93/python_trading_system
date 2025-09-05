@@ -5,7 +5,13 @@ This is a Python developed trading software for SHFE (Shanghai Futures Exchange)
 ## Features
 
 - **User Authentication**: Secure login to SHFE trading servers
+
+  <img width="630" height="394" alt="image" src="https://github.com/user-attachments/assets/f9218737-15c8-4a7f-a769-af3717e8b080" />
+
 - **Real-time Market Data**: Live price feeds and market information
+
+  <img width="791" height="624" alt="image" src="https://github.com/user-attachments/assets/91f2e0f7-b269-49cb-9328-70e550d16b2b" />
+
 - **Order Management**: Place, modify, and cancel trading orders
 - **Position Management**: Track positions and P&L
 - **Data Persistence**: SQLite database for storing market data and trading records
